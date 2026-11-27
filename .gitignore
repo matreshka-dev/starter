@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build / generated
+backend/dist/
+backend/coverage/
+frontend/browser/
+
+# Env (keep .env.example)
+backend/.env
+.env
+.env.local
+
+# Logs / OS / IDE
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Nest / TypeScript
+*.tsbuildinfo

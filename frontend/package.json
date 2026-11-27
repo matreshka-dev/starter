@@ -1,0 +1,14 @@
+{
+  "name": "matreshka-starter-frontend",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Matreshka browser client for starter",
+  "scripts": {
+    "sync:client": "node scripts/sync-matreshka-client.mjs",
+    "postinstall": "npm run sync:client",
+    "start": "npx --yes serve browser -l 4200 --no-port-switching"
+  },
+  "dependencies": {
+    "@matreshka/client-browser": "client-bff-protocol-0.8.0"
+  }
+}
