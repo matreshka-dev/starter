@@ -1,11 +1,11 @@
 FROM node:24-alpine AS sync
 WORKDIR /app
 
-COPY package.json package-lock.json* ./
+COPY package.json package-lock.json ./
 COPY scripts ./scripts
 COPY matreshka.config.json ./
 
-RUN npm install
+RUN npm ci
 
 FROM nginx:1.30-alpine
 RUN rm -rf /usr/share/nginx/html/*

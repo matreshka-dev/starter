@@ -57,10 +57,23 @@ npm start
 `applicationId` клиента = `window.location.host` (`localhost:4200`). Он должен
 совпадать с `APPLICATION_IDS` в `backend/.env`.
 
+### Docker
+
+```bash
+docker compose up --build
+```
+
+- Frontend: [http://localhost:4200](http://localhost:4200)
+- Backend HTTP: `http://localhost:3000`
+- Matreshka WS: `ws://127.0.0.1:3001` (браузер на хосте ходит на проброшенный порт)
+
+Образы: `backend/Dockerfile`, `frontend/Dockerfile`. Compose: `docker-compose.yml`.
+
 ## Структура
 
 ```text
 backend/
+  Dockerfile
   src/                 # NestJS (HTTP + Matreshka WS adapter/TLS)
   matreshka/
     host/              # instance, routes composition, client settings
@@ -68,9 +81,12 @@ backend/
     packages/theme/    # fonts + color tokens
   certs/               # тестовые mkcert-сертификаты (в git)
 frontend/
+  Dockerfile
+  nginx.conf
   matreshka.config.json
   scripts/sync-matreshka-client.mjs
   browser/             # generated из @matreshka/client-browser (не править)
+docker-compose.yml
 ```
 
 ## Пакеты Matreshka
