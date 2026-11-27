@@ -4,6 +4,7 @@ WORKDIR /app
 COPY package.json package-lock.json ./
 COPY scripts ./scripts
 COPY matreshka.config.json ./
+COPY overlay ./overlay
 
 RUN npm ci
 

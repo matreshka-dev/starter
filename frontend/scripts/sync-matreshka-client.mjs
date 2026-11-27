@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const pkg = join(root, "node_modules", "@matreshka", "client-browser");
 const out = join(root, "browser");
+const overlay = join(root, "overlay");
 
 await rm(out, { recursive: true, force: true });
 await mkdir(out, { recursive: true });
@@ -14,3 +15,4 @@ await cp(
   join(root, "matreshka.config.json"),
   join(out, "assets", "config.json"),
 );
+await cp(overlay, out, { recursive: true });

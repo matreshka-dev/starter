@@ -106,12 +106,13 @@ BFF и клиент якорятся на один dist-tag протокола:
 
 ## Env
 
-| Переменная                               | По умолчанию     | Назначение                                   |
-| ---------------------------------------- | ---------------- | -------------------------------------------- |
-| `PORT`                                   | `3000`           | Nest HTTP                                    |
-| `MATRESHKA_WS_PORT`                      | `3001`           | Matreshka WebSocket                          |
-| `APPLICATION_IDS`                        | `localhost:4200` | `applicationId` клиентов (через запятую)     |
-| `MATRESHKA_WS_SSL_CERT` / `_KEY` / `_CA` | —                | WSS, если заданы cert+key и файлы существуют |
+| Переменная                               | По умолчанию            | Назначение                                   |
+| ---------------------------------------- | ----------------------- | -------------------------------------------- |
+| `PORT`                                   | `3000`                  | Nest HTTP                                    |
+| `MATRESHKA_WS_PORT`                      | `3001`                  | Matreshka WebSocket                          |
+| `APPLICATION_IDS`                        | `localhost:4200`        | `applicationId` клиентов (через запятую)     |
+| `FRONTEND_PUBLIC_URL`                    | `http://localhost:4200` | Origin фронта (логотип, favicon)             |
+| `MATRESHKA_WS_SSL_CERT` / `_KEY` / `_CA` | —                       | WSS, если заданы cert+key и файлы существуют |
 
 ## WSS (опционально)
 

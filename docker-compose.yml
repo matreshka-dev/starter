@@ -8,6 +8,7 @@ services:
       PORT: "3000"
       MATRESHKA_WS_PORT: "3001"
       APPLICATION_IDS: localhost:4200
+      FRONTEND_PUBLIC_URL: http://localhost:4200
     # Для WSS раскомментируйте и пробросьте certs (уже в образе):
     # MATRESHKA_WS_SSL_CERT: ./certs/cert.pem
     # MATRESHKA_WS_SSL_KEY: ./certs/key.pem
