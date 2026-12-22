@@ -21,7 +21,7 @@ npx skills add matreshka-dev/agents--skill --agent cursor
 Skills подскажут соглашения BFF: `Context`, формы, layout, safe area, маршруты.
 Каталог и когда какой скилл нужен:
 [Agent Skills](https://github.com/matreshka-dev/agents--skill) ·
-[документация](https://github.com/matreshka-dev/matreshka/blob/main/docs/ai/agent-skills.md).
+[документация](https://github.com/matreshka-dev/matreshka/blob/main/docs/1-install/agent-skills.md).
 
 Обновление:
 
@@ -100,9 +100,9 @@ BFF и клиент якорятся на один dist-tag протокола:
 ```
 
 Обновление — см.
-[updating](https://github.com/matreshka-dev/matreshka/blob/main/docs/getting-started/updating.md)
+[updating](https://github.com/matreshka-dev/matreshka/blob/main/docs/1-install/updating.md)
 и
-[versioning](https://github.com/matreshka-dev/matreshka/blob/main/docs/reference/versioning.md).
+[versioning](https://github.com/matreshka-dev/matreshka/blob/main/docs/3-api/versioning.md).
 
 ## Env
 
@@ -140,9 +140,9 @@ mkcert -cert-file cert.pem -key-file key.pem localhost 127.0.0.1 10.0.2.2 ::1
 
 ## Документация Matreshka
 
-1. [Overview](https://github.com/matreshka-dev/matreshka/blob/main/docs/getting-started/overview.md)
-2. [Local setup](https://github.com/matreshka-dev/matreshka/blob/main/docs/getting-started/local-setup.md)
-3. [First app](https://github.com/matreshka-dev/matreshka/blob/main/docs/getting-started/first-app.md)
-4. [Client from npm](https://github.com/matreshka-dev/matreshka/blob/main/docs/getting-started/client-from-npm.md)
+1. [Обзор](https://github.com/matreshka-dev/matreshka/blob/main/docs/README.md)
+2. [Установка и настройка](https://github.com/matreshka-dev/matreshka/blob/main/docs/1-install/README.md)
+3. [Основные понятия](https://github.com/matreshka-dev/matreshka/blob/main/docs/2-concepts/README.md)
+4. [Клиент из npm](https://github.com/matreshka-dev/matreshka/blob/main/docs/1-install/client-from-npm.md)
 
 Для агентов в этом репозитории — см. [AGENTS.md](./AGENTS.md).
