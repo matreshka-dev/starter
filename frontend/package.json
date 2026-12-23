@@ -9,6 +9,6 @@
     "start": "npx --yes serve browser -l 4200 --no-port-switching"
   },
   "dependencies": {
-    "@matreshka/client-browser": "client-bff-protocol-0.8.0"
+    "@matreshka/client-browser": "^0.36.0"
   }
 }
